@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luk.ac/sitemap.xml
